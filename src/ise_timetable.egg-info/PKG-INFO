@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: ise-timetable
+Version: 0.1.0
+Summary: Stage 0 data ingestion and validation for the ISE timetable generator
+Requires-Python: >=3.11
+Requires-Dist: fastapi<1,>=0.121
+Requires-Dist: ortools<10,>=9.11
+Requires-Dist: pydantic<3,>=2.7
+Requires-Dist: python-docx<2,>=1.1
+Requires-Dist: python-multipart<1,>=0.0.20
+Requires-Dist: uvicorn<1,>=0.30
+Provides-Extra: test
+Requires-Dist: pytest<9,>=8; extra == "test"

@@ -1,0 +1,1227 @@
+{
+  "source_files": [],
+  "sections": [],
+  "faculty": [],
+  "workload_caps": {
+    "professor": 22,
+    "associate_professor": 28,
+    "assistant_professor": 32
+  },
+  "excluded_faculty": [],
+  "discrepancies": [],
+  "unassigned_subjects": [],
+  "inputs": [
+    {
+      "semester": 3,
+      "section": "G",
+      "subjects": [
+        {
+          "code": "P3MAT1",
+          "name": "Statistics and Probability",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [
+            "Wednesday P6",
+            "Thursday P5"
+          ],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Friday P4",
+            "Friday P7",
+            "Saturday P3"
+          ],
+          "unassigned": true
+        },
+        {
+          "code": "P3IS1",
+          "name": "Digital Circuits and Computer Organization",
+          "lecture_hours": 3,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [
+            "Purohit Srinivasacharya"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P1",
+            "Wednesday P5",
+            "Thursday P6",
+            "Friday P1",
+            "Saturday P4"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "P3IS2",
+          "name": "Operating Systems",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "H S Jayanna"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [
+            "Tuesday P4"
+          ],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P3",
+            "Friday P3",
+            "Saturday P2"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "P3IS3",
+          "name": "Data Structures",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "R Aparna"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [
+            "Friday P6"
+          ],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P4",
+            "Tuesday P3",
+            "Thursday P2"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISL1",
+          "name": "Data Structures Laboratory",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "RA",
+              "GBU",
+              "RGN"
+            ],
+            [
+              "RR",
+              "RBS"
+            ],
+            [
+              "RA",
+              "RBS"
+            ]
+          ],
+          "lab_slots": [
+            "Monday P5",
+            "Wednesday P1",
+            "Thursday P3"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISI1",
+          "name": "Object Oriented Programming with Java",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Sushma S A"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "SSA",
+              "MSR"
+            ],
+            [
+              "SSA",
+              "VNS"
+            ],
+            [
+              "SSA",
+              "MSR"
+            ]
+          ],
+          "lab_slots": [
+            "Thursday P3",
+            "Monday P5",
+            "Wednesday P1"
+          ],
+          "study_slots": [
+            "Friday P5"
+          ],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P2",
+            "Thursday P7",
+            "Friday P2"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISA3",
+          "name": "UNIX and Shell Programming",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Sowmya R B"
+          ],
+          "lab_batches": [
+            "ALL"
+          ],
+          "lab_teams": [
+            [
+              "RBS",
+              "VNS"
+            ]
+          ],
+          "lab_slots": [
+            "Tuesday P5"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISA1",
+          "name": "Data Visualization Laboratory",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Rajarajeshwari"
+          ],
+          "lab_batches": [
+            "ALL"
+          ],
+          "lab_teams": [
+            [
+              "RR",
+              "SSA"
+            ]
+          ],
+          "lab_slots": [
+            "Tuesday P5"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        }
+      ]
+    },
+    {
+      "semester": 3,
+      "section": "H",
+      "subjects": [
+        {
+          "code": "P3MAT1",
+          "name": "Statistics and Probability",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": true
+        },
+        {
+          "code": "P3IS1",
+          "name": "Digital Circuits and Computer Organization",
+          "lecture_hours": 3,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [
+            "M S Rudramurthy"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3IS2",
+          "name": "Operating Systems",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Sharath Kumar S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3IS3",
+          "name": "Data Structures",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Purohit Srinivasacharya"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISL1",
+          "name": "Data Structures Laboratory",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "PS",
+              "VNS"
+            ],
+            [
+              "RS",
+              "KK"
+            ],
+            [
+              "RS",
+              "RGN"
+            ]
+          ],
+          "lab_slots": [
+            "Tuesday P3",
+            "Thursday P6",
+            "Friday P5"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISI1",
+          "name": "Object Oriented Programming with Java",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "H Kavitha"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "NBC",
+              "RR"
+            ],
+            [
+              "GBU",
+              "RGN"
+            ],
+            [
+              "HK",
+              "RR"
+            ]
+          ],
+          "lab_slots": [
+            "Friday P5",
+            "Tuesday P3",
+            "Thursday P6"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISA3",
+          "name": "UNIX and Shell Programming",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Sowmya R B"
+          ],
+          "lab_batches": [
+            "ALL"
+          ],
+          "lab_teams": [
+            [
+              "RBS",
+              "VNS"
+            ]
+          ],
+          "lab_slots": [
+            "Saturday P1"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "P3ISA1",
+          "name": "Data Visualization Laboratory",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Rajarajeshwari"
+          ],
+          "lab_batches": [
+            "ALL"
+          ],
+          "lab_teams": [
+            [
+              "RR",
+              "SSP"
+            ]
+          ],
+          "lab_slots": [
+            "Saturday P1"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "section": "G",
+      "subjects": [
+        {
+          "code": "HSIS01",
+          "name": "Software Engineering and Project Management",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "M S Rudramurthy"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISI01",
+          "name": "Artificial Intelligence and Machine Learning",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Keerthan Kumar T G"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "KK",
+              "SKS"
+            ],
+            [
+              "KK",
+              "MSR"
+            ],
+            [
+              "KK",
+              "SKS"
+            ]
+          ],
+          "lab_slots": [
+            "Monday P5",
+            "Friday P1",
+            "Friday P5"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISI02",
+          "name": "Database Management System",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "H Kavitha"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "RBS",
+              "GBU"
+            ],
+            [
+              "HK",
+              "RBS"
+            ],
+            [
+              "HK",
+              "GBU"
+            ]
+          ],
+          "lab_slots": [
+            "Friday P5",
+            "Monday P5",
+            "Friday P1"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISL01",
+          "name": "Design Thinking and User Experience Laboratory",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Gangutai B U"
+          ],
+          "lab_batches": [
+            "ALL"
+          ],
+          "lab_teams": [
+            [
+              "GBU",
+              "KK"
+            ]
+          ],
+          "lab_slots": [
+            "Thursday P3"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISPEC011",
+          "name": "Data Communication",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Sharath Kumar S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S6ISMP",
+          "name": "Mini Project Work",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 4,
+          "faculty": [
+            "M S Rudramurthy"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "SHS04",
+          "name": "Research Methodology and IPR",
+          "lecture_hours": 2,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": true
+        },
+        {
+          "code": "SHS05",
+          "name": "Environmental Studies",
+          "lecture_hours": 0,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": true
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "section": "H",
+      "subjects": [
+        {
+          "code": "HSIS01",
+          "name": "Software Engineering and Project Management",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Keerthan Kumar T G"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISI01",
+          "name": "Artificial Intelligence and Machine Learning",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Sharmila S P"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "SSP",
+              "RS"
+            ],
+            [
+              "SSP",
+              "RGN"
+            ],
+            [
+              "SSP",
+              "RR"
+            ]
+          ],
+          "lab_slots": [
+            "B1:Monday P5",
+            "B2:Thursday P6",
+            "B3:Friday P3"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISI02",
+          "name": "Database Management System",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Sowmya R B"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "lab_teams": [
+            [
+              "RBS",
+              "RGN"
+            ],
+            [
+              "RBS",
+              "RGN"
+            ],
+            [
+              "RBS",
+              "GBU"
+            ]
+          ],
+          "lab_slots": [
+            "Friday P3",
+            "Tuesday P1",
+            "Thursday P5"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISL01",
+          "name": "Design Thinking and User Experience Laboratory",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Rajani G N"
+          ],
+          "lab_batches": [
+            "ALL"
+          ],
+          "lab_teams": [
+            [
+              "RGN",
+              "RR"
+            ]
+          ],
+          "lab_slots": [
+            "Saturday P3"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S5ISPEC011",
+          "name": "Data Communication",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Vidyashree N S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "S6ISMP",
+          "name": "Mini Project Work",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 4,
+          "faculty": [
+            "Vidyashree N S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        },
+        {
+          "code": "SHS04",
+          "name": "Research Methodology and IPR",
+          "lecture_hours": 2,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": true
+        },
+        {
+          "code": "SHS05",
+          "name": "Environmental Studies",
+          "lecture_hours": 0,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": true
+        }
+      ]
+    },
+    {
+      "semester": 7,
+      "section": "G",
+      "subjects": [
+        {
+          "code": "S7ISI01",
+          "name": "Full Stack Development",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Gangutai B U"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2"
+          ],
+          "lab_teams": [
+            [
+              "GBU",
+              "RBS"
+            ],
+            [
+              "GBU",
+              "SSP"
+            ]
+          ],
+          "lab_slots": [
+            "Monday P3",
+            "Tuesday P1"
+          ],
+          "study_slots": [
+            "Thursday P7"
+          ],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Wednesday P4",
+            "Thursday P2",
+            "Friday P4"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7ISI02",
+          "name": "Software Testing",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Vidyashree N S"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2"
+          ],
+          "lab_teams": [
+            [
+              "Tuesday P1"
+            ],
+            [
+              "Monday P3"
+            ]
+          ],
+          "lab_slots": [
+            "Tuesday P1",
+            "Monday P3"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P2",
+            "Thursday P1",
+            "Friday P3"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7IS01",
+          "name": "Cyber Security and Digital Forensics",
+          "lecture_hours": 3,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [
+            "Sharmila S P"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P4",
+            "Wednesday P3",
+            "Thursday P4",
+            "Thursday P5",
+            "Friday P2"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "OEC",
+          "name": "Open Elective",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P1",
+            "Wednesday P1",
+            "Friday P1"
+          ],
+          "unassigned": true
+        },
+        {
+          "code": "S7ISPEC033",
+          "name": "Software Defined Networks",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Ramu S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": "SDN_AGILE",
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P3",
+            "Wednesday P2",
+            "Thursday P3"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7ISPEC034",
+          "name": "Agile Software Technology and DevOps",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Nagaratna B C"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": "SDN_AGILE",
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P3",
+            "Wednesday P2",
+            "Thursday P3"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7ISMP2",
+          "name": "Major Project Phase II",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 12,
+          "faculty": [
+            "Sharath Kumar S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        }
+      ]
+    },
+    {
+      "semester": 7,
+      "section": "H",
+      "subjects": [
+        {
+          "code": "S7ISI01",
+          "name": "Full Stack Development",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Sushma S A"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2"
+          ],
+          "lab_teams": [
+            [
+              "SSA",
+              "KK"
+            ],
+            [
+              "SSA",
+              "RS"
+            ]
+          ],
+          "lab_slots": [
+            "Wednesday P5",
+            "Thursday P1"
+          ],
+          "study_slots": [
+            "Friday P4"
+          ],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P3",
+            "Tuesday P4",
+            "Wednesday P3"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7ISI02",
+          "name": "Software Testing",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 2,
+          "faculty": [
+            "Nagaratna B C"
+          ],
+          "lab_batches": [
+            "B1",
+            "B2"
+          ],
+          "lab_teams": [
+            [
+              "NBC",
+              "MSR"
+            ],
+            [
+              "NBC",
+              "RR"
+            ]
+          ],
+          "lab_slots": [
+            "Monday P6",
+            "Wednesday P5"
+          ],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P2",
+            "Tuesday P1",
+            "Thursday P6"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7IS01",
+          "name": "Cyber Security and Digital Forensics",
+          "lecture_hours": 3,
+          "tutorial_hours": 2,
+          "practical_hours": 0,
+          "faculty": [
+            "Ramu S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P4",
+            "Tuesday P2",
+            "Wednesday P4",
+            "Thursday P5",
+            "Friday P2"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "OEC",
+          "name": "Open Elective",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [
+            "Monday P1",
+            "Wednesday P1",
+            "Friday P1"
+          ],
+          "unassigned": true
+        },
+        {
+          "code": "S7ISPEC033",
+          "name": "Software Defined Networks",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Ramu S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": "SDN_AGILE",
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P3",
+            "Wednesday P2",
+            "Thursday P3"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7ISPEC034",
+          "name": "Agile Software Technology and DevOps",
+          "lecture_hours": 3,
+          "tutorial_hours": 0,
+          "practical_hours": 0,
+          "faculty": [
+            "Nagaratna B C"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": "SDN_AGILE",
+          "venue": null,
+          "fixed_slots": [
+            "Tuesday P3",
+            "Wednesday P2",
+            "Thursday P3"
+          ],
+          "unassigned": false
+        },
+        {
+          "code": "S7ISMP2",
+          "name": "Major Project Phase II",
+          "lecture_hours": 0,
+          "tutorial_hours": 0,
+          "practical_hours": 12,
+          "faculty": [
+            "Ramu S"
+          ],
+          "lab_batches": [],
+          "lab_teams": [],
+          "lab_slots": [],
+          "study_slots": [],
+          "parallel_group": null,
+          "venue": null,
+          "fixed_slots": [],
+          "unassigned": false
+        }
+      ]
+    }
+  ]
+}

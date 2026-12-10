@@ -1,0 +1,9 @@
+semester,code,name,lecture_hours,tutorial_hours,practical_hours,faculty,fixed_slots,lab_teams,lab_slots,parallel_group
+3,P3MAT1,Statistics and Probability,3,0,0,,
+3,P3IS1,Digital Circuits and Computer Organization,3,2,0,M S Rudramurthy,
+3,P3IS2,Operating Systems,3,0,0,Sharath Kumar S,
+3,P3IS3,Data Structures,3,0,0,Purohit Srinivasacharya,
+3,P3ISL1,Data Structures Laboratory,0,0,2,,,"B1:PS+VNS;B2:RS+KK;B3:RS+RGN","B1:Tuesday P3;B2:Thursday P6;B3:Friday P5",
+3,P3ISI1,Object Oriented Programming with Java,3,0,2,H Kavitha,,"B1:NBC+RR;B2:GBU+RGN;B3:HK+RR","B1:Friday P5;B2:Tuesday P3;B3:Thursday P6",
+3,P3ISA3,UNIX and Shell Programming,0,0,2,Sowmya R B,,"ALL:RBS+VNS","ALL:Saturday P1",
+3,P3ISA1,Data Visualization Laboratory,0,0,2,Rajarajeshwari,,"ALL:RR+SSP","ALL:Saturday P1",

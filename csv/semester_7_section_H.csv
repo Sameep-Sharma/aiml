@@ -1,0 +1,8 @@
+semester,code,name,lecture_hours,tutorial_hours,practical_hours,faculty,fixed_slots,lab_teams,lab_slots,study_slots,parallel_group,activity_slots
+7,S7ISI01,Full Stack Development,3,0,2,Sushma S A,Monday P3;Tuesday P4;Wednesday P3,"B1:SSA+KK;B2:SSA+RS","B1:Wednesday P5;B2:Thursday P1",Friday P4,
+7,S7ISI02,Software Testing,3,0,2,Nagaratna B C,Monday P2;Tuesday P1;Thursday P6,"B1:NBC+MSR;B2:NBC+RR","B1:Monday P6;B2:Wednesday P5",,
+7,S7IS01,Cyber Security and Digital Forensics,3,2,0,Ramu S,Monday P4;Tuesday P2;Wednesday P4;Thursday P5;Friday P2,,,,
+7,OEC,Open Elective,3,0,0,,Monday P1;Wednesday P1;Friday P1,,,,
+7,S7ISPEC033,Software Defined Networks,3,0,0,Ramu S,Tuesday P3;Wednesday P2;Thursday P3,,,,SDN_AGILE
+7,S7ISPEC034,Agile Software Technology and DevOps,3,0,0,Nagaratna B C,Tuesday P3;Wednesday P2;Thursday P3,,,,SDN_AGILE
+7,S7ISMP2,Major Project Phase II,0,0,12,Ramu S,,,,,,Tuesday P5-P7;Friday P5-P7;Saturday P1-P4

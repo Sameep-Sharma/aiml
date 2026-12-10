@@ -1,0 +1,9 @@
+semester,code,name,lecture_hours,tutorial_hours,practical_hours,faculty,fixed_slots,lab_teams,lab_slots,study_slots,parallel_group
+3,P3MAT1,Statistics and Probability,3,0,0,,Friday P4;Friday P7;Saturday P3,,,"Wednesday P6;Thursday P5",
+3,P3IS1,Digital Circuits and Computer Organization,3,2,0,Purohit Srinivasacharya,Tuesday P1;Wednesday P5;Thursday P6;Friday P1;Saturday P4,,,,
+3,P3IS2,Operating Systems,3,0,0,H S Jayanna,Monday P3;Friday P3;Saturday P2,,,Tuesday P4,
+3,P3IS3,Data Structures,3,0,0,R Aparna,Monday P4;Tuesday P3;Thursday P2,,,Friday P6,
+3,P3ISL1,Data Structures Laboratory,0,0,2,,,"B1:RA+GBU+RGN;B2:RR+RBS;B3:RA+RBS","B1:Monday P5;B2:Wednesday P1;B3:Thursday P3",,
+3,P3ISI1,Object Oriented Programming with Java,3,0,2,Sushma S A,Tuesday P2;Thursday P7;Friday P2,"B1:SSA+MSR;B2:SSA+VNS;B3:SSA+MSR","B1:Thursday P3;B2:Monday P5;B3:Wednesday P1",Friday P5,
+3,P3ISA3,UNIX and Shell Programming,0,0,2,Sowmya R B,,"ALL:RBS+VNS","ALL:Tuesday P5",,
+3,P3ISA1,Data Visualization Laboratory,0,0,2,Rajarajeshwari,,"ALL:RR+SSA","ALL:Tuesday P5",,

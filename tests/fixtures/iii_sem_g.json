@@ -1,0 +1,426 @@
+{
+  "header": {
+    "institution": "Siddaganga Institute of Technology, Tumakuru",
+    "department": "Department of Information Science and Engineering",
+    "term": "ODD SEMESTER",
+    "academic_year": "2026-2027",
+    "kind": "section",
+    "primary_label": "CLASS: III SEMESTER (G Section)",
+    "secondary_label": "LECTURE HALL NO: ISE 201"
+  },
+  "grid": [
+    {
+      "day": "MONDAY",
+      "start_slot": "P1",
+      "span": 2,
+      "entries": [
+        { "label": "Community Project", "kind": "activity", "bold": true }
+      ]
+    },
+    {
+      "day": "MONDAY",
+      "start_slot": "P3",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS2", "label": "OS", "kind": "theory", "faculty": ["HSJ"] }
+      ]
+    },
+    {
+      "day": "MONDAY",
+      "start_slot": "P4",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS3", "label": "DS", "kind": "theory", "faculty": ["RA"] }
+      ]
+    },
+    {
+      "day": "MONDAY",
+      "start_slot": "P5",
+      "span": 2,
+      "entries": [
+        {
+          "subject_code": "P3ISL1",
+          "label": "DS LAB (B1) (RA+GBU+RGN)",
+          "kind": "lab",
+          "batch": "B1",
+          "faculty": ["RA", "GBU", "RGN"]
+        },
+        {
+          "subject_code": "P3ISI1",
+          "label": "OOPS-JAVA LAB (B2) (SSA+VNS)",
+          "kind": "lab",
+          "batch": "B2",
+          "faculty": ["SSA", "VNS"]
+        }
+      ]
+    },
+    {
+      "day": "MONDAY",
+      "start_slot": "P7",
+      "span": 1,
+      "entries": [
+        { "subject_code": "FMAT", "label": "FMAT", "kind": "theory" }
+      ]
+    },
+
+    {
+      "day": "TUESDAY",
+      "start_slot": "P1",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS1", "label": "DC-CO", "kind": "theory", "faculty": ["PS"] }
+      ]
+    },
+    {
+      "day": "TUESDAY",
+      "start_slot": "P2",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3ISI1", "label": "OOPS-JAVA", "kind": "theory", "faculty": ["SSA"] }
+      ]
+    },
+    {
+      "day": "TUESDAY",
+      "start_slot": "P3",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS3", "label": "DS", "kind": "theory", "faculty": ["RA"] }
+      ]
+    },
+    {
+      "day": "TUESDAY",
+      "start_slot": "P4",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS2", "label": "OS(SH)", "kind": "study_hour", "faculty": ["HSJ"] }
+      ]
+    },
+    {
+      "day": "TUESDAY",
+      "start_slot": "P5",
+      "span": 2,
+      "entries": [
+        {
+          "subject_code": "P3ISA3",
+          "label": "UNIX LAB (RBS+VNS)",
+          "kind": "lab",
+          "faculty": ["RBS", "VNS"]
+        },
+        {
+          "subject_code": "P3ISA1",
+          "label": "DV LAB (RR+SSA)",
+          "kind": "lab",
+          "faculty": ["RR", "SSA"]
+        }
+      ]
+    },
+    {
+      "day": "TUESDAY",
+      "start_slot": "P7",
+      "span": 1,
+      "entries": [
+        { "subject_code": "FMAT", "label": "FMAT", "kind": "theory" }
+      ]
+    },
+
+    {
+      "day": "WEDNESDAY",
+      "start_slot": "P1",
+      "span": 2,
+      "entries": [
+        {
+          "subject_code": "P3ISL1",
+          "label": "DS LAB (B2) (RR+RBS)",
+          "sub_label": "Vasudha LAB",
+          "kind": "lab",
+          "batch": "B2",
+          "faculty": ["RR", "RBS"],
+          "venue": "Vasudha LAB"
+        },
+        {
+          "subject_code": "P3ISI1",
+          "label": "OOPS-JAVA LAB (B3) (SSA+MSR)",
+          "kind": "lab",
+          "batch": "B3",
+          "faculty": ["SSA", "MSR"]
+        }
+      ]
+    },
+    {
+      "day": "WEDNESDAY",
+      "start_slot": "P3",
+      "span": 2,
+      "entries": [
+        {
+          "label": "Logic Building and Problem Solving using C++",
+          "sub_label": "(Placement training)",
+          "kind": "activity",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "day": "WEDNESDAY",
+      "start_slot": "P5",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS1", "label": "DC-CO", "kind": "theory", "faculty": ["PS"] }
+      ]
+    },
+    {
+      "day": "WEDNESDAY",
+      "start_slot": "P6",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3MAT1", "label": "S&P (SH)", "kind": "study_hour" }
+      ]
+    },
+    {
+      "day": "WEDNESDAY",
+      "start_slot": "P7",
+      "span": 1,
+      "entries": [
+        { "subject_code": "FMAT", "label": "FMAT", "kind": "theory" }
+      ]
+    },
+
+    {
+      "day": "THURSDAY",
+      "start_slot": "P1",
+      "span": 1,
+      "entries": [
+        { "label": "-", "kind": "free" }
+      ]
+    },
+    {
+      "day": "THURSDAY",
+      "start_slot": "P2",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS3", "label": "DS", "kind": "theory", "faculty": ["RA"] }
+      ]
+    },
+    {
+      "day": "THURSDAY",
+      "start_slot": "P3",
+      "span": 2,
+      "entries": [
+        {
+          "subject_code": "P3ISL1",
+          "label": "DS LAB (B3) (RA+RBS)",
+          "kind": "lab",
+          "batch": "B3",
+          "faculty": ["RA", "RBS"]
+        },
+        {
+          "subject_code": "P3ISI1",
+          "label": "OOPS-JAVA LAB (B1) (SSA+MSR)",
+          "kind": "lab",
+          "batch": "B1",
+          "faculty": ["SSA", "MSR"]
+        }
+      ]
+    },
+    {
+      "day": "THURSDAY",
+      "start_slot": "P5",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3MAT1", "label": "S&P(SH)", "kind": "study_hour" }
+      ]
+    },
+    {
+      "day": "THURSDAY",
+      "start_slot": "P6",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS1", "label": "DC-CO", "kind": "theory", "faculty": ["PS"] }
+      ]
+    },
+    {
+      "day": "THURSDAY",
+      "start_slot": "P7",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3ISI1", "label": "OOPS-JAVA", "kind": "theory", "faculty": ["SSA"] }
+      ]
+    },
+
+    {
+      "day": "FRIDAY",
+      "start_slot": "P1",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS1", "label": "DC-CO(T)", "kind": "tutorial", "faculty": ["PS"] }
+      ]
+    },
+    {
+      "day": "FRIDAY",
+      "start_slot": "P2",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3ISI1", "label": "OOPS-JAVA", "kind": "theory", "faculty": ["SSA"] }
+      ]
+    },
+    {
+      "day": "FRIDAY",
+      "start_slot": "P3",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS2", "label": "OS", "kind": "theory", "faculty": ["HSJ"] }
+      ]
+    },
+    {
+      "day": "FRIDAY",
+      "start_slot": "P4",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3MAT1", "label": "S&P", "kind": "theory" }
+      ]
+    },
+    {
+      "day": "FRIDAY",
+      "start_slot": "P5",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3ISI1", "label": "OOPS-JAVA(SH)", "kind": "study_hour", "faculty": ["SSA"] }
+      ]
+    },
+    {
+      "day": "FRIDAY",
+      "start_slot": "P6",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS3", "label": "DS(SH)", "kind": "study_hour", "faculty": ["RA"] }
+      ]
+    },
+    {
+      "day": "FRIDAY",
+      "start_slot": "P7",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3MAT1", "label": "S&P", "kind": "theory" }
+      ]
+    },
+
+    {
+      "day": "SATURDAY",
+      "start_slot": "P1",
+      "span": 1,
+      "entries": [
+        { "label": "-", "kind": "free" }
+      ]
+    },
+    {
+      "day": "SATURDAY",
+      "start_slot": "P2",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS2", "label": "OS", "kind": "theory", "faculty": ["HSJ"] }
+      ]
+    },
+    {
+      "day": "SATURDAY",
+      "start_slot": "P3",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3MAT1", "label": "S&P", "kind": "theory" }
+      ]
+    },
+    {
+      "day": "SATURDAY",
+      "start_slot": "P4",
+      "span": 1,
+      "entries": [
+        { "subject_code": "P3IS1", "label": "DC-CO(T)", "kind": "tutorial", "faculty": ["PS"] }
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "sl_no": 1,
+      "code": "P3MAT1",
+      "name": "STATISTICS AND PROBABILITY",
+      "l_hours": 42,
+      "tlp_hours": 28,
+      "weekly_l_hours": 3,
+      "weekly_tlp_hours": 0,
+      "faculty": "Dr. NAVEEN KUMAR R T (MATHS)"
+    },
+    {
+      "sl_no": 2,
+      "code": "P3IS1",
+      "name": "DIGITAL CIRCUITS & COMPUTER ORGANIZATION",
+      "l_hours": 42,
+      "tlp_hours": 28,
+      "weekly_l_hours": 3,
+      "weekly_tlp_hours": 2,
+      "faculty": "Dr. PUROHIT SRINIVASACHARYA"
+    },
+    {
+      "sl_no": 3,
+      "code": "P3IS2",
+      "name": "OPERATING SYSTEMS",
+      "l_hours": 42,
+      "tlp_hours": 0,
+      "weekly_l_hours": 3,
+      "weekly_tlp_hours": 0,
+      "faculty": "Dr. H S JAYANNA"
+    },
+    {
+      "sl_no": 4,
+      "code": "P3IS3",
+      "name": "DATA STRUCTURES",
+      "l_hours": 42,
+      "tlp_hours": 0,
+      "weekly_l_hours": 3,
+      "weekly_tlp_hours": 0,
+      "faculty": "Dr. R APARNA"
+    },
+    {
+      "sl_no": 5,
+      "code": "P3ISL1",
+      "name": "DATA STRUCTURES LABORATORY",
+      "l_hours": 0,
+      "tlp_hours": 28,
+      "weekly_l_hours": 0,
+      "weekly_tlp_hours": 2,
+      "lab_hours": 2,
+      "faculty": "-"
+    },
+    {
+      "sl_no": 6,
+      "code": "P3ISI1",
+      "name": "OBJECT ORIENTED PROGRAMMING WITH JAVA (Integrated)",
+      "l_hours": 42,
+      "tlp_hours": 28,
+      "weekly_l_hours": 3,
+      "weekly_tlp_hours": 2,
+      "lab_hours": 2,
+      "faculty": "Mrs. SUSHMA S A"
+    },
+    {
+      "sl_no": 8,
+      "code": "P3ISA3",
+      "name": "UNIX & SHELL PROGRAMMING",
+      "l_hours": 0,
+      "tlp_hours": 28,
+      "weekly_l_hours": 0,
+      "weekly_tlp_hours": 2,
+      "lab_hours": 2,
+      "faculty": "Mrs. SOWMYA R B"
+    },
+    {
+      "sl_no": 9,
+      "code": "P3ISA1",
+      "name": "DATA VISUALIZATION LABORATORY",
+      "l_hours": 0,
+      "tlp_hours": 28,
+      "weekly_l_hours": 0,
+      "weekly_tlp_hours": 2,
+      "lab_hours": 2,
+      "faculty": "Mrs. RAJARAJESHWARI"
+    }
+  ],
+  "lab_venues_note": "LAB Venue: OOPS-JAVA LAB: Panini LAB, DS LAB: Kautilya/ Vasudha LAB, UNIX LAB: Vasudha LAB, DV LAB: Panini LAB, Placement Training: Vasudha LAB"
+}

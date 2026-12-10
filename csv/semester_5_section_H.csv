@@ -1,0 +1,9 @@
+semester,code,name,lecture_hours,tutorial_hours,practical_hours,faculty,fixed_slots,lab_teams,lab_slots,parallel_group,activity_slots
+5,HSIS01,Software Engineering and Project Management,3,0,0,Keerthan Kumar T G,
+5,S5ISI01,Artificial Intelligence and Machine Learning,3,0,2,Sharmila S P,,"B1:SSP+RS;B2:SSP+RGN;B3:SSP+RR","B1:Monday P5;B2:Thursday P6;B3:Friday P3",
+5,S5ISI02,Database Management System,3,0,2,Sowmya R B,,"B1:RBS+RGN;B2:RBS+RGN;B3:RBS+GBU","B1:Friday P3;B2:Tuesday P1;B3:Thursday P5",
+5,S5ISL01,Design Thinking and User Experience Laboratory,0,0,2,Rajani G N,,"ALL:RGN+RR","ALL:Saturday P3",
+5,S5ISPEC011,Data Communication,3,0,0,Vidyashree N S,
+5,S6ISMP,Mini Project Work,0,0,4,Vidyashree N S,,,,,Monday P7;Wednesday P6-P7
+5,SHS04,Research Methodology and IPR,2,2,0,,
+5,SHS05,Environmental Studies,0,2,0,,
